@@ -1,0 +1,32 @@
+---
+title: CleanBite Onboarding
+description: Safe onboarding for the CleanBite digital service prototype.
+template: splash
+hero:
+  tagline: A docs-as-code onboarding site for the CleanBite prototype. Synthetic data only. No real patient data.
+  actions:
+    - text: Quick start
+      link: /quick-start/
+      icon: right-arrow
+    - text: Safety rules
+      link: /safety-rules/
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## What this is
+
+This site is the onboarding guide for the CleanBite digital service prototype. It is for the delivery team: technical lead, community/support lead, and new joiner.
+
+<CardGrid stagger>
+  <Card title="Safe by default" icon="warning">
+    Synthetic data only. No real patient data. No autonomous clinical advice.
+  </Card>
+  <Card title="Clear workflow" icon="list-format">
+    Work moves through visible statuses with evidence and sign-off.
+  </Card>
+  <Card title="Prototype boundary" icon="information">
+    Demo and onboarding use only. Not a clinical go-live.
+  </Card>
+</CardGrid>

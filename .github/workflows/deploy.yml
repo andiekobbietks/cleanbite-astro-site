@@ -28,6 +28,9 @@ jobs:
         run: npm install
       - name: Build
         run: npm run build
+        env:
+          BASE_PATH: /cleanbite-astro-site
+          SITE: https://andiekobbietks.github.io
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

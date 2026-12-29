@@ -1,7 +1,35 @@
 import { defineConfig } from 'astro/config';
+import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: process.env.SITE || 'https://example.com',
+  site: process.env.SITE || 'https://andiekobbietks.github.io',
   base: process.env.BASE_PATH || '/',
-  output: 'static'
+  integrations: [
+    starlight({
+      title: 'CleanBite Onboarding',
+      description: 'CleanBite digital service prototype onboarding. Synthetic data only.',
+      customCss: ['./src/styles/custom.css'],
+      social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/andiekobbietks/cleanbite-astro-site' }],
+      sidebar: [
+        { label: 'Start here', items: [
+          { label: 'Overview', slug: 'index' },
+          { label: 'Quick start', slug: 'quick-start' },
+          { label: 'Team roles', slug: 'roles' },
+        ]},
+        { label: 'Safe delivery', items: [
+          { label: 'Safety rules', slug: 'safety-rules' },
+          { label: 'Workflow and statuses', slug: 'workflow' },
+          { label: 'Story and evidence', slug: 'story-evidence' },
+        ]},
+        { label: 'Prototype', items: [
+          { label: 'Demo flow', slug: 'demo-flow' },
+          { label: 'Access and sign-off', slug: 'access-signoff' },
+        ]},
+      ],
+      head: [
+        { tag: 'meta', attrs: { name: 'robots', content: 'noindex,nofollow,noarchive' } },
+        { tag: 'meta', attrs: { name: 'googlebot', content: 'noindex,nofollow,noarchive' } },
+      ],
+    }),
+  ],
 });
