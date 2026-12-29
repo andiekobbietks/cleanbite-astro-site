@@ -47,9 +47,12 @@
 /* Typography */
 h1, h2, h3, h4, h5, h6,
 .site-title,
-.hero h1 {
+.hero h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4 {
   font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, sans-serif !important;
-  color: var(--cb-navy);
+  color: var(--cb-navy) !important;
   letter-spacing: -0.01em;
 }
 
@@ -98,6 +101,23 @@ body {
   color: var(--cb-navy);
 }
 
+/* Link cards */
+.sl-link-card {
+  background: #fff !important;
+  border: 1px solid var(--cb-line) !important;
+  box-shadow: 0 4px 10px rgba(34, 54, 69, 0.05);
+}
+.sl-link-card .title {
+  color: var(--cb-navy) !important;
+}
+.sl-link-card .description {
+  color: var(--cb-body) !important;
+}
+.sl-link-card:is(:hover, :focus-visible) {
+  border-color: var(--cb-lime) !important;
+  background: #F9FBF3 !important;
+}
+
 /* Links */
 .sl-markdown-content a:not(.sl-link-button) {
   color: #54742F;
@@ -142,22 +162,148 @@ body {
   --sl-color-asides-text-accent: #8A1635;
   --sl-color-asides-border: #F3A9BC;
   background: #FDEBF0;
+  color: #5C1024;
+}
+.starlight-aside--caution .starlight-aside__title,
+.starlight-aside--caution p,
+.starlight-aside--caution a {
+  color: #8A1635 !important;
 }
 .starlight-aside--note {
   --sl-color-asides-text-accent: #223645;
   --sl-color-asides-border: #B0D163;
   background: #F9FBF3;
+  color: #223645;
+}
+.starlight-aside--note .starlight-aside__title,
+.starlight-aside--note p,
+.starlight-aside--note a {
+  color: #223645 !important;
 }
 
-/* Sidebar active */
+/* Sidebar */
+.sidebar-content,
+nav[aria-label='Main'] {
+  color: var(--cb-navy);
+}
+.sidebar-content a,
+.sidebar-content a span,
+.sidebar-content li a,
+nav[aria-label='Main'] a {
+  color: #223645 !important;
+}
+.sidebar-content a:hover,
+nav[aria-label='Main'] a:hover {
+  color: #223645 !important;
+  background: #EEF5E4 !important;
+}
+.sidebar-content .top-level > li > details > summary,
+.sidebar-content .group-label,
+.sidebar-content summary span,
+.sidebar-content .large,
+.starlight-sidebar-topics a,
+.sidebar-content details summary .group-label,
+.sidebar-content details summary span,
+.sidebar-content li > a > span {
+  color: #223645 !important;
+  font-weight: 600;
+}
+.sidebar-content a[aria-current='page'],
+.sidebar-content a[aria-current='page']:hover,
+.sidebar-content a[aria-current='page']:focus,
 [aria-current='page'],
 [aria-current='page']:hover,
 [aria-current='page']:focus {
   color: var(--cb-navy) !important;
   background: var(--cb-lime-100) !important;
+  font-weight: 600;
+}
+
+/* Pagination */
+.pagination-links a {
+  border: 1px solid var(--cb-line) !important;
+  background: #fff !important;
+  box-shadow: none !important;
+  color: var(--cb-navy) !important;
+}
+.pagination-links a:hover {
+  border-color: var(--cb-lime) !important;
+  background: #F9FBF3 !important;
+}
+.pagination-links .link-title,
+.pagination-links .link-page,
+.pagination-links span {
+  color: var(--cb-navy) !important;
+}
+.pagination-links .meta {
+  color: var(--cb-body) !important;
+}
+
+/* Skip link */
+a[href="#_top"] {
+  color: #223645 !important;
+  background: #B0D163 !important;
+}
+
+/* Theme select */
+starlight-theme-select label,
+starlight-theme-select span,
+starlight-theme-select select {
+  color: var(--cb-navy) !important;
 }
 
 /* Code */
 code {
   border-radius: 5px;
+}
+.sl-markdown-content code:not(pre code) {
+  color: #223645 !important;
+  background: #F4F9FC !important;
+  border: 1px solid #E7EBEC;
+}
+
+/* Right sidebar / TOC */
+.right-sidebar-panel,
+.right-sidebar-panel a,
+.right-sidebar-panel h2,
+starlight-toc a,
+starlight-toc h2,
+mobile-starlight-toc span {
+  color: #53626E !important;
+}
+starlight-toc a[aria-current='true'] {
+  color: #223645 !important;
+  font-weight: 600;
+}
+
+/* Muted text that must still pass contrast */
+.sl-markdown-content .meta,
+.sidebar-content .caret {
+  color: #53626E !important;
+}
+
+/* Strong overrides for Starlight text contrast */
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4,
+main h1, main h2, main h3, main h4,
+#_top {
+  color: #223645 !important;
+}
+.right-sidebar-panel h2,
+starlight-toc h2,
+starlight-toc a span,
+starlight-toc li a {
+  color: #53626E !important;
+}
+starlight-toc a[aria-current='true'] span,
+starlight-toc a[aria-current='true'] {
+  color: #223645 !important;
+}
+.sidebar-pane a,
+.sidebar-pane span,
+.sidebar-content ul li a span,
+.sidebar-content ul li a {
+  color: #223645 !important;
 }
