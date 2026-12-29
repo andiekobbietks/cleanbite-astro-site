@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+# This site is intended to be accessible by direct link, but not indexed by search engines.
