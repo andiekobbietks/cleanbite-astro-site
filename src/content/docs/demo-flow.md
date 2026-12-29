@@ -16,6 +16,7 @@ All steps use synthetic data.
 ## Project link
 
 - GitHub repo: https://github.com/andiekobbietks/cleanbite-odoo-addons
+- Visual evidence: see the [Visual evidence](/visual-evidence/) page for screenshots and mockups.
 
 ## Boundary
 
