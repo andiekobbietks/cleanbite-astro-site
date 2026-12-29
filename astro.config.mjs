@@ -14,6 +14,7 @@ export default defineConfig({
         { label: 'Start here', items: [
           { label: 'Overview', slug: 'index' },
           { label: 'Quick start', slug: 'quick-start' },
+          { label: 'First day checklist', slug: 'checklist' },
           { label: 'Team roles', slug: 'roles' },
         ]},
         { label: 'Safe delivery', items: [
