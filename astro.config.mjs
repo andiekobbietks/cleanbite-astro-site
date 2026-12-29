@@ -9,7 +9,7 @@ export default defineConfig({
       title: 'CleanBite Onboarding',
       description: 'CleanBite digital service prototype onboarding. Synthetic data only.',
       logo: {
-        src: './public/favicon.svg',
+        src: './public/cleanbite-mark.png',
         alt: 'CleanBite',
       },
       customCss: ['./src/styles/custom.css'],
@@ -17,6 +17,7 @@ export default defineConfig({
       head: [
         { tag: 'meta', attrs: { name: 'robots', content: 'noindex,nofollow,noarchive' } },
         { tag: 'meta', attrs: { name: 'googlebot', content: 'noindex,nofollow,noarchive' } },
+        { tag: 'link', attrs: { rel: 'icon', type: 'image/png', href: '/favicon.png' } },
         { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
         { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: true } },
         { tag: 'link', attrs: { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Rubik:wght@400;500;600&display=swap' } },
