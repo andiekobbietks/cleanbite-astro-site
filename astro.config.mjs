@@ -25,7 +25,11 @@ export default defineConfig({
         { label: 'Prototype', items: [
           { label: 'Demo flow', slug: 'demo-flow' },
           { label: 'Visual evidence', slug: 'visual-evidence' },
+          { label: 'Project links', slug: 'project-links' },
           { label: 'Access and sign-off', slug: 'access-signoff' },
+        ]},
+        { label: 'Help', items: [
+          { label: 'FAQ', slug: 'faq' },
         ]},
       ],
       head: [
