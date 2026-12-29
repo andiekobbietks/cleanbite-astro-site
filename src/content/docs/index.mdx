@@ -3,33 +3,54 @@ title: CleanBite Onboarding
 description: Safe onboarding for the CleanBite digital service prototype.
 template: splash
 hero:
-  tagline: A docs-as-code onboarding site for the CleanBite prototype. Synthetic data only. No real patient data.
+  tagline: "A docs-as-code onboarding guide for the CleanBite prototype. Everything here is for safe demo delivery: synthetic data only, clear workflow, and visible evidence."
   actions:
     - text: Quick start
       link: /quick-start/
       icon: right-arrow
+    - text: First day checklist
+      link: /checklist/
+      icon: approve-check
     - text: Visual evidence
       link: /visual-evidence/
-      icon: external
-    - text: Safety rules
-      link: /safety-rules/
       variant: minimal
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import { Card, CardGrid, Aside, LinkCard } from '@astrojs/starlight/components';
 
-## What this is
+<Aside type="caution" title="Prototype boundary">
+This is a demo/onboarding prototype. Use synthetic data only. No real patient data. No autonomous clinical advice.
+</Aside>
 
-This site is the onboarding guide for the CleanBite digital service prototype. It is for the delivery team: technical lead, community/support lead, and new joiner.
+## Start with the basics
 
 <CardGrid stagger>
-  <Card title="Safe by default" icon="warning">
-    Synthetic data only. No real patient data. No autonomous clinical advice.
+  <Card title="1. Read the rules" icon="warning">
+    Start with [Safety rules](/safety-rules/). The non-negotiables protect people, data, and trust.
   </Card>
-  <Card title="Clear workflow" icon="list-format">
-    Work moves through visible statuses with evidence and sign-off.
+  <Card title="2. Pick a Ready ticket" icon="list-format">
+    Use [Workflow and statuses](/workflow/). Only work on tickets with clear acceptance criteria.
   </Card>
-  <Card title="Prototype boundary" icon="information">
-    Demo and onboarding use only. Not a clinical go-live.
+  <Card title="3. Show evidence" icon="approve-check">
+    Use [Story and evidence](/story-evidence/). A ticket is done only when evidence and sign-off are visible.
   </Card>
+</CardGrid>
+
+## What the prototype covers
+
+The demo flow is simple and visible:
+
+**Waitlist -> CRM lead -> Booking -> Meeting -> Follow-up**
+
+All steps use synthetic records. See the full [Demo flow](/demo-flow/) and [Visual evidence](/visual-evidence/).
+
+<img src={new URL('../../assets/images/16-demo-before-create.png', import.meta.url).href} alt="CleanBite demo screen showing the consultation workflow before creation" />
+
+## Key pages
+
+<CardGrid>
+  <LinkCard title="Quick start" href="/quick-start/" description="The 5-step start for a new joiner." />
+  <LinkCard title="Team roles" href="/roles/" description="Who owns setup, priorities, and sign-off." />
+  <LinkCard title="Project links" href="/project-links/" description="GitHub repo and onboarding site links." />
+  <LinkCard title="FAQ" href="/faq/" description="Common questions and safe answers." />
 </CardGrid>

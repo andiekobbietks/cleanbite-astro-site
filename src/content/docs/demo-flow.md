@@ -7,11 +7,21 @@ description: The CleanBite prototype demo journey.
 
 All steps use synthetic data.
 
-1. **Waitlist** - A person registers interest.
-2. **CRM lead** - The enquiry is tracked with next action.
-3. **Booking** - An appointment is scheduled.
-4. **Meeting** - The session happens in the demo setup.
-5. **Follow-up** - Outcome and next step are recorded.
+| Step | What happens | What should be visible |
+|---|---|---|
+| 1. Waitlist | A person registers interest. | Synthetic contact record created. |
+| 2. CRM lead | The enquiry is tracked. | Owner, status, and next action recorded. |
+| 3. Booking | An appointment is scheduled. | Booking confirmation in demo system. |
+| 4. Meeting | The session happens. | Meeting record/link (demo setup). |
+| 5. Follow-up | Outcome and next step are recorded. | Notes, status update, and evidence. |
+
+## Visual walkthrough
+
+<img src={new URL('../../assets/images/16-demo-before-create.png', import.meta.url).href} alt="Demo screen before creating a consultation" />
+
+<img src={new URL('../../assets/images/17-demo-after-create.png', import.meta.url).href} alt="Demo screen after creating a consultation" />
+
+<img src={new URL('../../assets/images/18-demo-join-room-fake.png', import.meta.url).href} alt="Demo screen showing the join room step" />
 
 ## Project link
 
