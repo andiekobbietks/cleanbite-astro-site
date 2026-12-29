@@ -8,8 +8,19 @@ export default defineConfig({
     starlight({
       title: 'CleanBite Onboarding',
       description: 'CleanBite digital service prototype onboarding. Synthetic data only.',
+      logo: {
+        src: './public/favicon.svg',
+        alt: 'CleanBite',
+      },
       customCss: ['./src/styles/custom.css'],
       social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/andiekobbietks/cleanbite-astro-site' }],
+      head: [
+        { tag: 'meta', attrs: { name: 'robots', content: 'noindex,nofollow,noarchive' } },
+        { tag: 'meta', attrs: { name: 'googlebot', content: 'noindex,nofollow,noarchive' } },
+        { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.googleapis.com' } },
+        { tag: 'link', attrs: { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: true } },
+        { tag: 'link', attrs: { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Rubik:wght@400;500;600&display=swap' } },
+      ],
       sidebar: [
         { label: 'Start here', items: [
           { label: 'Overview', slug: 'index' },
@@ -31,10 +42,6 @@ export default defineConfig({
         { label: 'Help', items: [
           { label: 'FAQ', slug: 'faq' },
         ]},
-      ],
-      head: [
-        { tag: 'meta', attrs: { name: 'robots', content: 'noindex,nofollow,noarchive' } },
-        { tag: 'meta', attrs: { name: 'googlebot', content: 'noindex,nofollow,noarchive' } },
       ],
     }),
   ],

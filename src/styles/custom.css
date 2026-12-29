@@ -1,36 +1,117 @@
 :root {
-  --sl-color-accent-low: #d7e2ee;
-  --sl-color-accent: #2e5e8a;
-  --sl-color-accent-high: #122b45;
-  --sl-color-white: #ffffff;
-  --sl-color-gray-1: #f4f7fa;
-  --sl-color-gray-2: #d6dee8;
-  --sl-color-gray-5: #5a6672;
-  --sl-color-black: #122b45;
+  /* CleanBite brand tokens (from Cleanbite-App-Brand-Guidelines) */
+  --cb-navy: #223645;
+  --cb-body: #647589;
+  --cb-lime: #B0D163;
+  --cb-leaf: #8FB569;
+  --cb-pink: #E12354;
+  --cb-pale: #F4F9FC;
+  --cb-line: #E7EBEC;
+  --cb-white: #FFFFFF;
+  --cb-navy-600: #1C2C39;
+  --cb-navy-700: #16242E;
+  --cb-lime-100: #F1F7E3;
+  --cb-lime-200: #E3EFC8;
+  --cb-lime-700: #748A41;
+
+  /* Starlight mapping */
+  --sl-color-accent-low: #E3EFC8;
+  --sl-color-accent: #748A41;
+  --sl-color-accent-high: #223645;
+
+  --sl-color-white: #FFFFFF;
+  --sl-color-gray-1: #F4F9FC;
+  --sl-color-gray-2: #E7EBEC;
+  --sl-color-gray-3: #B2B9BE;
+  --sl-color-gray-4: #859099;
+  --sl-color-gray-5: #647589;
+  --sl-color-gray-6: #53626E;
+  --sl-color-black: #223645;
+
+  --sl-color-bg: #FFFFFF;
+  --sl-color-bg-nav: #F4F9FC;
+  --sl-color-bg-sidebar: #F4F9FC;
+  --sl-color-hairline-shade: #E7EBEC;
+  --sl-color-hairline-light: #E7EBEC;
+
+  --sl-color-text: #223645;
+  --sl-color-text-accent: #54742F;
+
+  --sl-font: 'Rubik', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --sl-font-system: 'Rubik', ui-sans-serif, system-ui, -apple-system, sans-serif;
+
   --sl-text-h1: 2.2rem;
   --sl-text-h2: 1.6rem;
 }
 
-/* Hero polish */
+/* Typography */
+h1, h2, h3, h4, h5, h6,
+.site-title,
+.hero h1 {
+  font-family: 'Poppins', ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+  color: var(--cb-navy);
+  letter-spacing: -0.01em;
+}
+
+body {
+  color: var(--cb-body);
+}
+
+/* Hero */
 .hero {
   padding-block: 2rem;
 }
 .hero .tagline {
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   max-width: 52rem;
+  color: var(--cb-body);
+}
+[data-has-hero] .hero {
+  background: linear-gradient(180deg, #F4F9FC 0%, #FFFFFF 100%);
+  border-bottom: 1px solid var(--cb-line);
+}
+
+/* Primary action button: lime fill + navy text (brand rule) */
+.sl-link-button.primary {
+  background: var(--cb-lime) !important;
+  color: var(--cb-navy) !important;
+  border-color: var(--cb-lime) !important;
+  font-weight: 600;
+}
+.sl-link-button.primary:hover {
+  background: #C1DB85 !important;
+}
+
+/* Secondary/minimal */
+.sl-link-button.minimal {
+  color: var(--cb-navy) !important;
 }
 
 /* Cards */
 .card {
-  border: 1px solid var(--sl-color-gray-2);
-  box-shadow: 0 2px 8px rgba(18, 43, 69, 0.04);
+  border: 1px solid var(--cb-line);
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(34, 54, 69, 0.06);
+  background: #fff;
+}
+.card .title {
+  color: var(--cb-navy);
+}
+
+/* Links */
+.sl-markdown-content a:not(.sl-link-button) {
+  color: #54742F;
+  text-underline-offset: 0.18em;
+}
+.sl-markdown-content a:not(.sl-link-button):hover {
+  color: var(--cb-navy);
 }
 
 /* Images */
 .sl-markdown-content img {
-  border: 1px solid var(--sl-color-gray-2);
+  border: 1px solid var(--cb-line);
   border-radius: 10px;
-  box-shadow: 0 6px 18px rgba(18, 43, 69, 0.08);
+  box-shadow: 0 8px 16px rgba(34, 54, 69, 0.06);
   margin: 1rem 0 1.5rem;
   background: #fff;
 }
@@ -39,21 +120,44 @@
 .sl-markdown-content table {
   display: table;
   width: 100%;
-  border: 1px solid var(--sl-color-gray-2);
-  border-radius: 8px;
+  border: 1px solid var(--cb-line);
+  border-radius: 10px;
   overflow: hidden;
 }
 .sl-markdown-content th {
-  background: #eef4f9;
-  color: #122b45;
+  background: var(--cb-pale);
+  color: var(--cb-navy);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+.sl-markdown-content td {
+  color: var(--cb-body);
 }
 
-/* Notes */
+/* Asides */
 .starlight-aside {
   border-radius: 10px;
 }
+.starlight-aside--caution {
+  --sl-color-asides-text-accent: #8A1635;
+  --sl-color-asides-border: #F3A9BC;
+  background: #FDEBF0;
+}
+.starlight-aside--note {
+  --sl-color-asides-text-accent: #223645;
+  --sl-color-asides-border: #B0D163;
+  background: #F9FBF3;
+}
 
-/* Links */
-.sl-markdown-content a {
-  text-underline-offset: 0.18em;
+/* Sidebar active */
+[aria-current='page'],
+[aria-current='page']:hover,
+[aria-current='page']:focus {
+  color: var(--cb-navy) !important;
+  background: var(--cb-lime-100) !important;
+}
+
+/* Code */
+code {
+  border-radius: 5px;
 }
